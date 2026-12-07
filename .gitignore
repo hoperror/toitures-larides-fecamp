@@ -1,0 +1,8 @@
+data/
+*.gpkg
+*.tif
+*.vrt
+*.aux.xml
+*.qgz~
+*.qgs~
+__pycache__/
