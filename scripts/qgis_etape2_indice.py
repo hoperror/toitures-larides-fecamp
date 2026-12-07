@@ -15,7 +15,7 @@ from qgis.core import (QgsCoordinateReferenceSystem, QgsProject, QgsRasterLayer,
                        QgsVectorFileWriter, QgsVectorLayer)
 
 # ---------------------------------------------------------------- paramètres
-PROJET = Path(r"C:\Users\lucas\Documents\projets\toitures_favorables_larides_fecamp")
+PROJET = PROJET = Path(QgsProject.instance().homePath())
 GPKG = PROJET / "data" / "raw" / "fecamp.gpkg"
 COUCHE_BATIMENTS = "batiments_fecamp"
 COUCHE_EAU = "eau_littorale"
